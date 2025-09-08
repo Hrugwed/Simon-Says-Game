@@ -20,7 +20,7 @@ A modern, responsive Simon Says memory game built with vanilla JavaScript, HTML5
 
 ## 🚀 Live Demo
 
-[Play the game live on Vercel](https://simon-says-game.vercel.app)
+[Play the game live on Vercel]((https://vercel.com/hrugweds-projects/simon-says-game-nrc3))
 
 ## 🎯 How to Play
 
@@ -177,9 +177,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- Portfolio: [Your Portfolio](https://yourportfolio.com)
+- Portfolio: [Your Portfolio](https://hrugwed-portfolio.vercel.app)
 
 ## 🙏 Acknowledgments
 
